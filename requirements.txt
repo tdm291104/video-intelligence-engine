@@ -1,0 +1,24 @@
+# CLI & Display
+click>=8.1.0
+rich>=13.7.0
+python-dotenv>=1.0.0
+
+# Video processing
+scenedetect[opencv]>=0.6.3
+ffmpeg-python>=0.2.0
+
+# Storage & Search
+chromadb>=0.5.0
+rank_bm25>=0.2.2
+underthesea>=6.8.0
+
+# Embeddings (local model — no API credits needed)
+sentence-transformers>=2.7.0
+
+# HTTP client
+httpx>=0.27.0
+openai>=1.0.0
+
+# Testing
+pytest>=8.0.0
+pytest-mock>=3.14.0

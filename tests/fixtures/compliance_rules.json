@@ -1,0 +1,45 @@
+[
+  {
+    "rule_id": "VN-001",
+    "country": "VN",
+    "trigger_claim_patterns": ["chính hãng", "cam kết chính hãng", "100% authentic", "authentic"],
+    "required_within_sec": 5,
+    "required_evidence_types": ["certificate_shown", "disclaimer_text"],
+    "severity": "high",
+    "description": "Claim 'chính hãng' phải có certificate hoặc disclaimer xuất hiện trong 5 giây"
+  },
+  {
+    "rule_id": "VN-002",
+    "country": "VN",
+    "forbidden_claim_patterns": ["số 1", "tốt nhất", "duy nhất", "number one", "best in"],
+    "exception_evidence_types": ["citation_shown"],
+    "severity": "medium",
+    "description": "Superlative claims cần có citation, nếu không sẽ bị flag"
+  },
+  {
+    "rule_id": "VN-003",
+    "country": "VN",
+    "trigger_claim_patterns": ["giảm giá", "sale", "khuyến mãi", "ưu đãi", "giảm sốc"],
+    "required_within_sec": 10,
+    "required_evidence_types": ["price", "promotion"],
+    "severity": "low",
+    "description": "Claim sale/khuyến mãi phải có giá hoặc promotion text trong 10 giây"
+  },
+  {
+    "rule_id": "ID-001",
+    "country": "ID",
+    "trigger_claim_patterns": ["asli", "original", "garansi asli"],
+    "required_within_sec": 5,
+    "required_evidence_types": ["certificate_shown", "disclaimer_text"],
+    "severity": "high",
+    "description": "Indonesia: Claim 'asli/original' phải có bằng chứng"
+  },
+  {
+    "rule_id": "ID-002",
+    "country": "ID",
+    "forbidden_claim_patterns": ["nomor satu", "terbaik", "paling murah"],
+    "exception_evidence_types": ["citation_shown"],
+    "severity": "medium",
+    "description": "Indonesia: Superlative claims cần citation"
+  }
+]

@@ -1,0 +1,17 @@
+# Environment
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Generated data (videos, keyframes, vector store, indexes)
+storage/
+
+# OS / editor
+.DS_Store
+
+# Local Claude Code settings
+.claude/
